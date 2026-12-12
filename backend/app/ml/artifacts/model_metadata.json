@@ -1,0 +1,114 @@
+{
+  "selected_model": "random_forest",
+  "features": [
+    "length_url",
+    "length_hostname",
+    "ip",
+    "nb_dots",
+    "nb_hyphens",
+    "nb_at",
+    "nb_qm",
+    "nb_and",
+    "nb_or",
+    "nb_eq",
+    "nb_underscore",
+    "nb_tilde",
+    "nb_percent",
+    "nb_slash",
+    "nb_colon",
+    "nb_comma",
+    "nb_semicolumn",
+    "nb_dollar",
+    "nb_www",
+    "nb_com",
+    "nb_dslash",
+    "http_in_path",
+    "https_token",
+    "ratio_digits_url",
+    "ratio_digits_host",
+    "punycode",
+    "port",
+    "nb_subdomains",
+    "prefix_suffix",
+    "shortening_service",
+    "path_extension",
+    "length_words_raw",
+    "char_repeat",
+    "shortest_words_raw",
+    "shortest_word_host",
+    "shortest_word_path",
+    "longest_words_raw",
+    "longest_word_host",
+    "longest_word_path",
+    "avg_words_raw",
+    "avg_word_host",
+    "avg_word_path",
+    "phish_hints",
+    "suspicious_tld"
+  ],
+  "feature_count": 44,
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.8306,
+      "precision_phishing": 0.8528,
+      "recall_phishing": 0.799,
+      "f1_phishing": 0.825
+    },
+    "random_forest": {
+      "accuracy": 0.8838,
+      "precision_phishing": 0.8881,
+      "recall_phishing": 0.8782,
+      "f1_phishing": 0.8831
+    },
+    "extra_trees": {
+      "accuracy": 0.875,
+      "precision_phishing": 0.8878,
+      "recall_phishing": 0.8585,
+      "f1_phishing": 0.8729
+    },
+    "gradient_boosting": {
+      "accuracy": 0.8712,
+      "precision_phishing": 0.8824,
+      "recall_phishing": 0.8564,
+      "f1_phishing": 0.8692
+    }
+  },
+  "rows_in_source": 11430,
+  "rows_used": 11428,
+  "rows_skipped_or_removed": 2,
+  "target_column": "status",
+  "class_distribution": {
+    "legitimate": 5715,
+    "phishing": 5713
+  },
+  "evaluation": "Stratified 75/25 holdout split; random_state=42.",
+  "feature_policy": "URL-only features recomputed from the URL; webpage, hyperlink, WHOIS and reputation columns are not used.",
+  "classification_report": {
+    "legitimate": {
+      "precision": 0.8795847750865052,
+      "recall": 0.8894331700489853,
+      "f1-score": 0.8844815588030619,
+      "support": 1429.0
+    },
+    "phishing": {
+      "precision": 0.8881019830028328,
+      "recall": 0.8781512605042017,
+      "f1-score": 0.8830985915492958,
+      "support": 1428.0
+    },
+    "accuracy": 0.8837941897094854,
+    "macro avg": {
+      "precision": 0.883843379044669,
+      "recall": 0.8837922152765935,
+      "f1-score": 0.8837900751761789,
+      "support": 2857.0
+    },
+    "weighted avg": {
+      "precision": 0.8838418884587543,
+      "recall": 0.8837941897094854,
+      "f1-score": 0.8837903172075497,
+      "support": 2857.0
+    }
+  },
+  "warning": "Holdout metrics are an initial estimate, not proof of real-world performance. Validate on newer, independent URLs before deployment."
+}

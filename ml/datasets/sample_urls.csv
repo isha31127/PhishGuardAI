@@ -1,0 +1,17 @@
+url,label
+https://www.wikipedia.org,legitimate
+https://www.python.org,legitimate
+https://www.mozilla.org,legitimate
+https://www.example.com,legitimate
+https://www.iana.org,legitimate
+https://www.kernel.org,legitimate
+https://www.gnu.org,legitimate
+https://www.debian.org,legitimate
+http://192.0.2.10/login/verify,phishing
+http://secure-account-login.example.invalid/verify,phishing
+http://xn--pple-43d.example.invalid/account,phishing
+http://example.invalid/login/login/update,phishing
+http://banking-security.example.invalid/confirm-password,phishing
+http://tinyurl.com/account-verify,phishing
+http://example.invalid/@login/verify,phishing
+http://192.0.2.55/secure/update,phishing

@@ -1,0 +1,22 @@
+.venv/\n__pycache__/\n*.py[cod]\n.env\n.pytest_cache/\nbackend/data/\nbackend/app/ml/artifacts/*.joblib\nbackend/app/ml/artifacts/*.json\n
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+Environment variables
+.env
+.env.*
+Database
+*.db
+*.sqlite3
+IDE
+.vscode/
+.idea/
+Logs
+*.log
+System files
+.DS_Store
+Thumbs.db
